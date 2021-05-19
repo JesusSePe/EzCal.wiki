@@ -1,2 +1,2 @@
-# [User documentation](https://github.com/JesusSePe/EzCal/wiki/Docs)
-# Full documentation
+# [Documentación de usuario](https://github.com/JesusSePe/EzCal/wiki/Docs)
+# Documentación completa
