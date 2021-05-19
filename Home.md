@@ -1,1 +1,2 @@
-Welcome to the EzCal wiki!
+# [User documentation](https://github.com/JesusSePe/EzCal/wiki/Docs)
+# Full documentation
